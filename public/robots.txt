@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nova-chen151.github.io/sitemap.xml
+Sitemap: https://nova-chen151.github.io/VAST-Sim/sitemap.xml
+Sitemap: https://nova-chen151.github.io/DriveAudit/sitemap.xml
+Sitemap: https://nova-chen151.github.io/simCDPT.github.io/sitemap.xml
