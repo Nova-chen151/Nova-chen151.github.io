@@ -6,7 +6,7 @@ Personal academic homepage of **Yuhang Chen (陈宇航 / NOVAICHEN)**, second-ye
 
 ## Highlights
 
-- **Editorial Two-Column Layout & Multi-Page Navigation**: Dedicated views for `About`, `Publications` (11 papers + 3 granted Chinese invention patents), `Projects` (PaperASTRA & Tongji Academic LaTeX Templates), `News`, `Service`, `Demos`, `Research Assistant`, and an always-synced `Academic-LaTeX CV`.
+- **Editorial Two-Column Layout & Multi-Page Navigation**: Dedicated views for `About`, `Publications` (11 papers + 3 granted Chinese invention patents), `Projects` (PaperASTRA, StarTok & Tongji Academic LaTeX Templates), `News`, `Service`, `Demos`, `Research Assistant`, and an always-synced `Academic-LaTeX CV`.
 - **Interactive 3D Visitor Earth Globe**: Theme-adaptive (Light/Dark) 3D orthographic canvas globe featuring 33 global research hubs, golden great-circle arcs, glowing yellow flow pulses, inertia drag, zoom, and quick-fly navigation.
 - **Kinetic 3D Nova Star Mark & Autonomous Trajectory Backdrop**: Real-time 60fps faceted crystal Nova Star brand mark, Ocean-Slate highway dot-matrix margins, and a twilight highway cover footer.
 - **Live Synced Academic-LaTeX CV**: Auto-generated bilingual CV (English / 中文) directly from `src/data/*`, supporting one-click A4 Print-to-PDF, `.tex`, and Markdown export.

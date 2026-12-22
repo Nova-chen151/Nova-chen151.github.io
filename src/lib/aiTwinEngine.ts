@@ -65,12 +65,23 @@ function answerOffline(query: string, uiLang: Language, focusedPaperId?: string)
     };
   }
 
-  // Check PaperASTRA / Projects
-  if (q.includes('paperastra') || q.includes('video') || q.includes('cinema') || q.includes('latex') || q.includes('视频') || q.includes('模板')) {
+  // Check PaperASTRA / StarTok / Projects
+  if (
+    q.includes('paperastra') ||
+    q.includes('startok') ||
+    q.includes('stars') ||
+    q.includes('knowledge map') ||
+    q.includes('星标') ||
+    q.includes('video') ||
+    q.includes('cinema') ||
+    q.includes('latex') ||
+    q.includes('视频') ||
+    q.includes('模板')
+  ) {
     const text =
       lang === 'zh'
-        ? `除了自动驾驶论文外，我开源维护了 **PaperASTRA**（GitHub 87+ Stars）—— 支持输入 PDF / arXiv / 论文链接，自动生成 1080p 旁白科学解读视频，且每条核心论断都能回溯到原论文页码与原句；同时维护了同济大学学术报告与 Cover Letter 的 **LaTeX 模板**。`
-        : `Beyond autonomous driving papers, I created **PaperASTRA** (87+ GitHub stars), an open-source engine that turns PDF/arXiv papers into 1080p narrated scientific videos with every major claim traced back to its exact source page and sentence. I also maintain clean Tongji University LaTeX templates for academic reports and cover letters.`;
+        ? `除了自动驾驶论文外，我还开源维护了以下科研工具与模板：\n\n- **PaperASTRA**（GitHub 87+ Stars）：支持输入 PDF / arXiv / 论文链接，自动生成 1080p 旁白科学解读视频，且每条核心论断都能回溯到原论文页码与原句。\n- **StarTok**：零依赖的 GitHub Actions + LLM 工具，每 3 天自动将 GitHub Stars 整理为多级知识地图与领域洞察，并自动追踪待开源论文的代码发布进度。\n- **同济大学 LaTeX 模板**：涵盖课程/科研报告与国际期刊投稿 Cover Letter。`
+        : `Beyond autonomous driving papers, I maintain several open-source research tools and templates:\n\n- **PaperASTRA** (87+ GitHub stars): Turns PDF/arXiv papers into 1080p narrated scientific videos with every major claim traced back to its exact source page and sentence.\n- **StarTok**: A zero-dependency GitHub Actions + LLM workflow that turns GitHub Stars into a self-updating multi-level knowledge map with domain takeaways and automated paper code-release tracking.\n- **Tongji Academic LaTeX Templates**: Clean reusable templates for course/research reports and journal submission cover letters.`;
     return {
       content: text,
       citedPaperIds: [],

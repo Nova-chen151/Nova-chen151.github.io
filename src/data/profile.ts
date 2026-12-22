@@ -62,6 +62,18 @@ export const profile = {
       linkLabel: 'DriveAudit',
     },
     {
+      id: 'news-startok',
+      date: 'Dec. 2026',
+      year: 2026,
+      category: 'opensource',
+      content: {
+        en: 'Open-sourced **StarTok** — turning GitHub Stars into a self-updating, LLM-curated knowledge map with code-release tracking.',
+        zh: '开源 **StarTok** —— 将 GitHub Stars 自动整理为持续更新的 LLM 个人知识地图，并追踪待开源论文代码进度。',
+      },
+      link: 'https://github.com/Nova-chen151/StarTok',
+      linkLabel: 'GitHub',
+    },
+    {
       id: 'news-1',
       date: 'Nov. 2026',
       year: 2026,

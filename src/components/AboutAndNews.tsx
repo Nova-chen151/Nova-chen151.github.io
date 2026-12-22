@@ -73,7 +73,7 @@ export const AboutAndNews: React.FC<AboutAndNewsProps> = ({ lang, onViewAllNews 
               </p>
               <p className="text-pretty">
                 I am passionate about bridging real-world driving data with generative simulation to advance the
-                safety, realism, and testing effectiveness of autonomous vehicles. Beyond research papers, I actively
+                safety, realism, and testing effectiveness of autonomous vehicles. Beyond papers, I actively
                 contribute official baselines and leaderboards for the{' '}
                 <a
                   href="#engineering"
@@ -81,12 +81,19 @@ export const AboutAndNews: React.FC<AboutAndNewsProps> = ({ lang, onViewAllNews 
                 >
                   OnSite Autonomous Driving Challenges
                 </a>{' '}
-                and develop open-source tools such as{' '}
+                and build tools like{' '}
                 <a
                   href="#projects"
                   className="font-medium text-[var(--theme-color)] underline-offset-4 hover:text-[var(--theme-color-hover)] hover:underline"
                 >
                   PaperASTRA
+                </a>{' '}
+                and{' '}
+                <a
+                  href="#projects"
+                  className="font-medium text-[var(--theme-color)] underline-offset-4 hover:text-[var(--theme-color-hover)] hover:underline"
+                >
+                  StarTok
                 </a>
                 .
               </p>
@@ -145,6 +152,13 @@ export const AboutAndNews: React.FC<AboutAndNewsProps> = ({ lang, onViewAllNews 
                   className="font-medium text-[var(--theme-color)] underline-offset-4 hover:text-[var(--theme-color-hover)] hover:underline"
                 >
                   PaperASTRA
+                </a>{' '}
+                与{' '}
+                <a
+                  href="#projects"
+                  className="font-medium text-[var(--theme-color)] underline-offset-4 hover:text-[var(--theme-color-hover)] hover:underline"
+                >
+                  StarTok
                 </a>{' '}
                 等开源科研工具。加入同济大学之前，我于 2025 年获长安大学交通工程学士学位。
               </p>

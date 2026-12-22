@@ -22,6 +22,25 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
+    id: 'startok',
+    name: 'StarTok',
+    category: { en: 'Open-Source Tool', zh: '开源科研工具' },
+    tagline: {
+      en: 'Turn your GitHub Stars into a self-updating, LLM-curated knowledge map — in one README.',
+      zh: '将凌乱的 GitHub Stars 转化为自动更新、LLM 整理的个人知识地图。',
+    },
+    description: {
+      en: 'A zero-dependency GitHub Actions workflow powered by any OpenAI-compatible LLM that automatically organizes your starred repositories into a multi-level knowledge map with domain takeaways, tracks pending paper code releases, and renders crisp zero-wrap Markdown tables every 3 days.',
+      zh: '零依赖、基于 GitHub Actions 与任意 OpenAI 兼容大模型的开源工具：每 3 天增量同步 GitHub Stars，自动构建多级主题知识图谱与领域洞察，追踪待开源论文代码仓库状态，并在单份 README 中输出清爽不折行的表格。',
+    },
+    tags: ['GitHub Stars', 'LLM Curated', 'GitHub Actions', 'Zero-Dep'],
+    image: './assets/project-startok.png',
+    links: [
+      { label: 'GitHub', href: 'https://github.com/Nova-chen151/StarTok', kind: 'code' },
+      { label: 'Showcase', href: 'https://github.com/Nova-chen151/StarTok/blob/main/examples/researchtok_showcase.md', kind: 'project' },
+    ],
+  },
+  {
     id: 'tongji-latex',
     name: 'Tongji Academic LaTeX Templates',
     category: { en: 'Academic Templates', zh: '学术排版模板' },
@@ -36,6 +55,7 @@ export const projects: ProjectItem[] = [
     },
     tags: ['Tongji University', 'Course Report', 'Cover Letter', 'LaTeX'],
     image: './assets/project-tongji-latex.png',
+    frameless: true,
     links: [
       { label: 'Report Template', href: 'https://github.com/Nova-chen151/Tongji-report-latex', kind: 'code' },
       { label: 'Cover Letter', href: 'https://github.com/Nova-chen151/Tongji-cover_letter-latex', kind: 'code' },

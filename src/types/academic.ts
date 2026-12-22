@@ -131,6 +131,8 @@ export interface ProjectItem {
   tags?: string[];
   video?: string;
   image?: string;
+  /** Render image directly on the page sheet without outer frame/background tint */
+  frameless?: boolean;
   links: LinkItem[];
 }
 

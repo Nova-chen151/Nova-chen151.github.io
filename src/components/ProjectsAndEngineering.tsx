@@ -59,7 +59,7 @@ export const ProjectShowcaseList: React.FC<{ lang: Language }> = ({ lang }) => {
           return (
             <article key={proj.id} className="interactive-row group -mx-3 px-3 py-5">
               <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
-                {/* Left: 336px Live Video or Background-Free 3-Page PDF Preview */}
+                {/* Left: 336px Live Video, Crisp Framed Preview, or Background-Free PDF Sheets */}
                 <button
                   type="button"
                   onClick={() => setPreviewProject(proj)}
@@ -67,7 +67,9 @@ export const ProjectShowcaseList: React.FC<{ lang: Language }> = ({ lang }) => {
                   className={`group/demo relative block w-full shrink-0 overflow-hidden transition-all duration-300 sm:w-[336px] ${
                     proj.video
                       ? 'aspect-[16/9] rounded-xl border border-[var(--theme-divider)] bg-[#0b111c] shadow-[0_3px_14px_rgba(24,24,24,0.06)] hover:border-[var(--theme-color-border)]'
-                      : 'rounded-xl bg-transparent'
+                      : proj.frameless
+                        ? 'rounded-xl bg-transparent'
+                        : 'rounded-xl border border-[var(--theme-divider)] bg-white shadow-[0_3px_14px_rgba(24,24,24,0.06)] hover:border-[var(--theme-color-border)]'
                   }`}
                 >
                   {proj.video ? (
@@ -213,7 +215,9 @@ export const ProjectShowcaseList: React.FC<{ lang: Language }> = ({ lang }) => {
               className={`mt-5 overflow-hidden rounded-xl ${
                 previewProject.video
                   ? 'border border-[var(--theme-divider)] bg-[#0b111c]'
-                  : 'bg-transparent py-1'
+                  : previewProject.frameless
+                    ? 'bg-transparent py-1'
+                    : 'border border-[var(--theme-divider)] bg-white'
               }`}
             >
               {previewProject.video ? (
