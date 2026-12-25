@@ -500,7 +500,7 @@ export const publications: Publication[] = [
     title: '基于数据驱动模型的自动驾驶仿真测试系统研究与应用',
     authors: ['孙杰', '陈宇航', '范镓麟', '杨宇豪', '孙剑*'],
     venueShort: "汽车工程 '26",
-    venueFull: '汽车工程 (Automotive Engineering), 2026',
+    venueFull: '汽车工程 (Automotive Engineering), 2026, 48(12): 3013–3022',
     venueBadge: 'Journal',
     isLead: false,
     year: 2026,
@@ -542,12 +542,23 @@ export const publications: Publication[] = [
         '完成软件在环与 Jetson AGX Orin 域控硬件在环验证，综合评分较规则方法提升 17.5%、背景车碰撞率由 27.28% 降至 14.21%。',
       ],
     },
-    links: [],
+    links: [
+      {
+        label: 'Paper',
+        href: 'https://www.qichegongcheng.com/CN/10.19562/j.chinasae.qcgc.2026.12.014',
+        kind: 'paper',
+      },
+    ],
     bibtex: `@article{sun2026datadriven,
   title   = {Data-Driven Traffic Simulation for Autonomous Driving Testing: Methodology and Applications (基于数据驱动模型的自动驾驶仿真测试系统研究与应用)},
   author  = {Sun, Jie and Chen, Yuhang and Fan, Jialin and Yang, Yuhao and Sun, Jian},
   journal = {Automotive Engineering (汽车工程)},
-  year    = {2026}
+  volume  = {48},
+  number  = {12},
+  pages   = {3013--3022},
+  year    = {2026},
+  doi     = {10.19562/j.chinasae.qcgc.2026.12.014},
+  url     = {https://www.qichegongcheng.com/CN/10.19562/j.chinasae.qcgc.2026.12.014}
 }`,
     aiNotes: {
       method: {
